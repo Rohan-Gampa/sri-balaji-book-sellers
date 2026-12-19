@@ -1,0 +1,6 @@
+{
+  "name": "Sri Balaji Book Seller",
+  "description": "Mobile-friendly product catalog for Sri Balaji Book Seller in Kamareddy, Telangana — featuring books, stationery, sports goods, and gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
